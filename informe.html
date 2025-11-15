@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe del Proyecto - Joyería Reciclada</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .informe-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 100px 20px 50px;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: var(--gradient-1);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 107, 157, 0.3);
+        }
+        
+        .back-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255, 107, 157, 0.4);
+        }
+        
+        .informe-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: var(--gradient-3);
+            border-radius: 20px;
+        }
+        
+        .informe-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--dark-gray);
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .informe-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+        }
+        
+        .informe-section {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            animation: fadeInUp 0.6s ease-out;
+        }
+        
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-icon {
+            font-size: 2.5rem;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-3);
+            border-radius: 15px;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--dark-gray);
+        }
+        
+        .section-content {
+            color: var(--text-gray);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+        
+        .section-content h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-gray);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.4rem;
+        }
+        
+        .section-content ul {
+            margin-left: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .section-content li {
+            margin-bottom: 0.8rem;
+            position: relative;
+        }
+        
+        .section-content li::marker {
+            color: var(--primary-pink);
+        }
+        
+        .highlight-box {
+            background: var(--gradient-3);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--primary-pink);
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .tech-item {
+            background: var(--gradient-3);
+            padding: 1rem;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--dark-gray);
+            transition: all 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 107, 157, 0.2);
+        }
+        
+        .objectives-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .objective-card {
+            background: var(--gradient-3);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .objective-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 107, 157, 0.15);
+        }
+        
+        .objective-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .objective-card h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-gray);
+            margin-bottom: 0.5rem;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="informe-container">
+        <a href="index.html" class="back-button">
+            ← Volver al Inicio
+        </a>
+        
+        <div class="informe-header">
+            <h1 class="informe-title">Informe del Proyecto</h1>
+            <p class="informe-subtitle">Joyería Reciclada - Sitio Web Estático</p>
+        </div>
+        
+        <!-- Introducción -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">📋</div>
+                <h2 class="section-title">Introducción</h2>
+            </div>
+            <div class="section-content">
+                <p>
+                    Este proyecto consiste en el desarrollo de un sitio web estático para una joyería especializada 
+                    en la creación de piezas únicas utilizando materiales reciclados. El sitio web está diseñado 
+                    para ser visualmente atractivo, moderno y completamente funcional, permitiendo a los usuarios 
+                    explorar la colección de joyas, buscar productos específicos y obtener información detallada 
+                    sobre cada pieza.
+                </p>
+                <div class="highlight-box">
+                    <strong>Objetivo Principal:</strong> Crear una plataforma web que muestre de manera elegante 
+                    y profesional la colección de joyas recicladas, destacando los valores de sostenibilidad y 
+                    artesanía que caracterizan al proyecto.
+                </div>
+            </div>
+        </section>
+        
+        <!-- Objetivos -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">🎯</div>
+                <h2 class="section-title">Objetivos del Proyecto</h2>
+            </div>
+            <div class="objectives-grid">
+                <div class="objective-card">
+                    <div class="objective-icon">💎</div>
+                    <h4>Exhibición de Productos</h4>
+                    <p>Mostrar la colección completa de joyas de manera atractiva y organizada</p>
+                </div>
+                <div class="objective-card">
+                    <div class="objective-icon">🔍</div>
+                    <h4>Búsqueda Eficiente</h4>
+                    <p>Implementar un sistema de búsqueda que permita encontrar productos por tipo, material o estilo</p>
+                </div>
+                <div class="objective-card">
+                    <div class="objective-icon">📱</div>
+                    <h4>Diseño Responsive</h4>
+                    <p>Garantizar una experiencia óptima en todos los dispositivos (móvil, tablet, desktop)</p>
+                </div>
+                <div class="objective-card">
+                    <div class="objective-icon">✨</div>
+                    <h4>Experiencia de Usuario</h4>
+                    <p>Crear una interfaz moderna con animaciones y efectos visuales atractivos</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Tecnologías Utilizadas -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">🛠️</div>
+                <h2 class="section-title">Tecnologías Utilizadas</h2>
+            </div>
+            <div class="section-content">
+                <h3>Frontend</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">HTML5</div>
+                    <div class="tech-item">CSS3</div>
+                    <div class="tech-item">JavaScript (ES6+)</div>
+                    <div class="tech-item">Google Fonts</div>
+                </div>
+                
+                <h3>Características Técnicas</h3>
+                <ul>
+                    <li><strong>Arquitectura:</strong> Sitio web estático sin dependencias de frameworks</li>
+                    <li><strong>Almacenamiento:</strong> LocalStorage para persistencia de favoritos</li>
+                    <li><strong>Animaciones:</strong> CSS Animations y Transitions</li>
+                    <li><strong>Efectos Visuales:</strong> Glassmorphism, Gradientes, Partículas</li>
+                    <li><strong>Responsive Design:</strong> Media Queries y Flexbox/Grid</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Funcionalidades -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">⚙️</div>
+                <h2 class="section-title">Funcionalidades Implementadas</h2>
+            </div>
+            <div class="section-content">
+                <h3>Navegación y Estructura</h3>
+                <ul>
+                    <li>Header fijo con navegación suave entre secciones</li>
+                    <li>Sección hero con animaciones de entrada</li>
+                    <li>Buscador funcional con filtrado en tiempo real</li>
+                    <li>Grid de productos con efectos hover y 3D</li>
+                </ul>
+                
+                <h3>Interactividad</h3>
+                <ul>
+                    <li>Modal de detalles de producto con información completa</li>
+                    <li>Sistema de favoritos con persistencia en LocalStorage</li>
+                    <li>Efectos de cursor personalizado</li>
+                    <li>Animaciones de partículas en el fondo</li>
+                    <li>Efectos parallax en el scroll</li>
+                </ul>
+                
+                <h3>Efectos Visuales</h3>
+                <ul>
+                    <li>Inclinación 3D de tarjetas al pasar el mouse</li>
+                    <li>Overlays con glassmorphism en productos</li>
+                    <li>Animaciones de sparkles flotantes</li>
+                    <li>Gradientes y sombras dinámicas</li>
+                    <li>Transiciones suaves en todos los elementos</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Diseño -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">🎨</div>
+                <h2 class="section-title">Diseño y Estética</h2>
+            </div>
+            <div class="section-content">
+                <h3>Paleta de Colores</h3>
+                <ul>
+                    <li><strong>Rosa Principal:</strong> #ff6b9d - Color principal de la marca</li>
+                    <li><strong>Rosa Secundario:</strong> #ffb3d1 - Acentos y gradientes</li>
+                    <li><strong>Dorado:</strong> #d4af37 - Elementos destacados</li>
+                    <li><strong>Fondo:</strong> #fef9f6 - Tono crema suave</li>
+                </ul>
+                
+                <h3>Tipografía</h3>
+                <ul>
+                    <li><strong>Playfair Display:</strong> Títulos y encabezados (elegante, serif)</li>
+                    <li><strong>Poppins:</strong> Texto general (moderna, sans-serif)</li>
+                </ul>
+                
+                <h3>Principios de Diseño</h3>
+                <ul>
+                    <li>Diseño minimalista y limpio</li>
+                    <li>Espaciado generoso para mejor legibilidad</li>
+                    <li>Jerarquía visual clara</li>
+                    <li>Consistencia en todos los componentes</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Estructura del Proyecto -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">📁</div>
+                <h2 class="section-title">Estructura del Proyecto</h2>
+            </div>
+            <div class="section-content">
+                <h3>Archivos Principales</h3>
+                <ul>
+                    <li><strong>index.html:</strong> Página principal con toda la estructura del sitio</li>
+                    <li><strong>informe.html:</strong> Página de informe del proyecto (esta página)</li>
+                    <li><strong>styles.css:</strong> Estilos CSS con todas las animaciones y efectos</li>
+                    <li><strong>script.js:</strong> Lógica JavaScript para interactividad y funcionalidades</li>
+                    <li><strong>README.md:</strong> Documentación e instrucciones de uso</li>
+                </ul>
+                
+                <h3>Organización del Código</h3>
+                <ul>
+                    <li>Código modular y bien comentado</li>
+                    <li>Variables CSS para fácil personalización</li>
+                    <li>Funciones JavaScript organizadas por funcionalidad</li>
+                    <li>Media queries para diseño responsive</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Despliegue -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">🚀</div>
+                <h2 class="section-title">Despliegue y Hosting</h2>
+            </div>
+            <div class="section-content">
+                <h3>GitHub Pages</h3>
+                <p>
+                    El sitio está diseñado para ser desplegado fácilmente en GitHub Pages, 
+                    lo que permite alojamiento gratuito y actualizaciones simples mediante Git.
+                </p>
+                
+                <h3>Ventajas del Sitio Estático</h3>
+                <ul>
+                    <li>Alta velocidad de carga</li>
+                    <li>Sin necesidad de servidor o base de datos</li>
+                    <li>Fácil mantenimiento</li>
+                    <li>Compatible con cualquier hosting estático</li>
+                    <li>SEO friendly</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Conclusión -->
+        <section class="informe-section">
+            <div class="section-header">
+                <div class="section-icon">✅</div>
+                <h2 class="section-title">Conclusión</h2>
+            </div>
+            <div class="section-content">
+                <p>
+                    Este proyecto demuestra cómo es posible crear un sitio web moderno, funcional y visualmente 
+                    atractivo utilizando únicamente tecnologías web estándar (HTML, CSS y JavaScript). El sitio 
+                    combina diseño elegante con funcionalidades avanzadas, ofreciendo una excelente experiencia 
+                    de usuario sin necesidad de frameworks complejos o backends.
+                </p>
+                <div class="highlight-box">
+                    <strong>Resultado Final:</strong> Un sitio web completamente funcional, responsive y listo para 
+                    producción que puede ser fácilmente desplegado en GitHub Pages o cualquier servicio de hosting estático.
+                </div>
+            </div>
+        </section>
+        
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="index.html" class="back-button">
+                ← Volver al Inicio
+            </a>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

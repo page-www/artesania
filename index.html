@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyería Reciclada - Joyas Únicas con Materiales Reciclados</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">💎</span>
+                <span class="logo-text">Joyería Reciclada</span>
+            </div>
+            <a href="#favoritos" class="favoritos-mobile" id="favoritosMobile">
+                <span class="heart-icon">❤️</span>
+                <span id="favoritosCountMobile" class="favoritos-badge-mobile">0</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#favoritos" id="favoritosLink">Favoritos <span id="favoritosCount" class="favoritos-badge">0</span></a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="informe.html" class="informe-link">📚 Informe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Joyería Única</span>
+                <span class="title-line">con Materiales</span>
+                <span class="title-line highlight">Reciclados</span>
+            </h1>
+            <p class="hero-subtitle">Cada pieza cuenta una historia de sostenibilidad y elegancia</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#productos" class="cta-button">Explorar Colección</a>
+                <a href="informe.html" class="cta-button" style="background: var(--gradient-2);">📚 Ver Informe del Proyecto</a>
+            </div>
+        </div>
+        <div class="floating-elements">
+            <div class="floating-circle circle-1"></div>
+            <div class="floating-circle circle-2"></div>
+            <div class="floating-circle circle-3"></div>
+            <div class="floating-circle circle-4"></div>
+            <div class="floating-circle circle-5"></div>
+        </div>
+        <div class="sparkles">
+            <span class="sparkle">✨</span>
+            <span class="sparkle">💫</span>
+            <span class="sparkle">⭐</span>
+            <span class="sparkle">✨</span>
+            <span class="sparkle">💎</span>
+            <span class="sparkle">✨</span>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box" id="searchBoxMain">
+                <input type="text" id="searchInput" placeholder="Buscar joyas por tipo, material o estilo..." class="search-input">
+                <button class="search-button" id="searchButtonMain">🔍</button>
+            </div>
+            <div id="searchResults" class="search-results"></div>
+        </div>
+    </section>
+
+    <!-- Compact Search Box (sticky) -->
+    <div class="search-box search-box-compact" id="searchBoxCompact">
+        <input type="text" id="searchInputCompact" placeholder="Buscar joyas..." class="search-input">
+        <button class="search-button" id="searchButtonCompact">🔍</button>
+    </div>
+
+    <!-- Products Section -->
+    <section id="productos" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Colección</h2>
+            <p class="section-subtitle">Descubre nuestras creaciones únicas hechas con amor y materiales reciclados</p>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Collares -->
+                <div class="product-card" data-category="collares" data-material="vidrio" data-style="elegante">
+                    <div class="product-image">
+                        <div class="product-badge">Nuevo</div>
+                        <div class="image-placeholder">📿</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Collar de Vidrio Reciclado</h3>
+                        <p class="product-description">Elegante collar hecho con vidrio reciclado de botellas, pulido a mano</p>
+                        <span class="product-tag">Elegante</span>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="collares" data-material="metal" data-style="bohemio">
+                    <div class="product-image">
+                        <div class="image-placeholder">✨</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Collar Bohemio de Metal</h3>
+                        <p class="product-description">Diseño bohemio con metales reciclados de diferentes tonos</p>
+                        <span class="product-tag">Bohemio</span>
+                    </div>
+                </div>
+
+                <!-- Pulseras -->
+                <div class="product-card" data-category="pulseras" data-material="plastico" data-style="moderno">
+                    <div class="product-image">
+                        <div class="product-badge">Popular</div>
+                        <div class="image-placeholder">💫</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pulsera de Plástico Reciclado</h3>
+                        <p class="product-description">Modernas pulseras hechas con plástico reciclado de colores vibrantes</p>
+                        <span class="product-tag">Moderno</span>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pulseras" data-material="textil" data-style="casual">
+                    <div class="product-image">
+                        <div class="image-placeholder">🌸</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pulsera de Tela Reciclada</h3>
+                        <p class="product-description">Suave y cómoda pulsera tejida con telas recicladas</p>
+                        <span class="product-tag">Casual</span>
+                    </div>
+                </div>
+
+                <!-- Anillos -->
+                <div class="product-card" data-category="anillos" data-material="metal" data-style="elegante">
+                    <div class="product-image">
+                        <div class="image-placeholder">💍</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Anillo de Metal Reciclado</h3>
+                        <p class="product-description">Anillo elegante hecho con metales preciosos reciclados</p>
+                        <span class="product-tag">Elegante</span>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="anillos" data-material="vidrio" data-style="vintage">
+                    <div class="product-image">
+                        <div class="product-badge">Exclusivo</div>
+                        <div class="image-placeholder">💎</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Anillo Vintage de Vidrio</h3>
+                        <p class="product-description">Diseño vintage con vidrio reciclado de cristalería antigua</p>
+                        <span class="product-tag">Vintage</span>
+                    </div>
+                </div>
+
+                <!-- Aretes -->
+                <div class="product-card" data-category="aretes" data-material="metal" data-style="moderno">
+                    <div class="product-image">
+                        <div class="image-placeholder">✨</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Aretes de Metal Reciclado</h3>
+                        <p class="product-description">Aretes modernos con diseño geométrico en metal reciclado</p>
+                        <span class="product-tag">Moderno</span>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aretes" data-material="plastico" data-style="casual">
+                    <div class="product-image">
+                        <div class="image-placeholder">🌺</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Aretes de Plástico Reciclado</h3>
+                        <p class="product-description">Coloridos aretes hechos con plástico reciclado</p>
+                        <span class="product-tag">Casual</span>
+                    </div>
+                </div>
+
+                <!-- Broches -->
+                <div class="product-card" data-category="broches" data-material="textil" data-style="vintage">
+                    <div class="product-image">
+                        <div class="image-placeholder">🦋</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Broche de Tela Reciclada</h3>
+                        <p class="product-description">Delicado broche hecho con telas recicladas en diseño floral</p>
+                        <span class="product-tag">Vintage</span>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="broches" data-material="metal" data-style="elegante">
+                    <div class="product-image">
+                        <div class="image-placeholder">🌹</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Broche Elegante de Metal</h3>
+                        <p class="product-description">Broche elegante con metal reciclado y diseño minimalista</p>
+                        <span class="product-tag">Elegante</span>
+                    </div>
+                </div>
+
+                <!-- Brazaletes -->
+                <div class="product-card" data-category="brazaletes" data-material="vidrio" data-style="bohemio">
+                    <div class="product-image">
+                        <div class="image-placeholder">🌙</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Brazalete Bohemio de Vidrio</h3>
+                        <p class="product-description">Brazalete bohemio con cuentas de vidrio reciclado</p>
+                        <span class="product-tag">Bohemio</span>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="brazaletes" data-material="metal" data-style="moderno">
+                    <div class="product-image">
+                        <div class="product-badge">Nuevo</div>
+                        <div class="image-placeholder">⭐</div>
+                        <div class="product-overlay">
+                            <button class="view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Brazalete Moderno de Metal</h3>
+                        <p class="product-description">Brazalete de diseño moderno con metal reciclado</p>
+                        <span class="product-tag">Moderno</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Favorites Section -->
+    <section id="favoritos" class="favorites-section">
+        <div class="container">
+            <h2 class="section-title">Mis Favoritos</h2>
+            <p class="section-subtitle">Tus productos favoritos guardados</p>
+            <div id="favoritesContainer" class="favorites-container">
+                <p class="no-favorites">Aún no tienes productos favoritos. ¡Explora la colección y agrega tus favoritos!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-nosotros" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre Nosotros</h2>
+                    <p class="about-description">
+                        En <strong>Joyería Reciclada</strong>, creemos que la belleza puede nacer de la sostenibilidad. 
+                        Cada pieza que creamos es única, hecha a mano con materiales reciclados cuidadosamente seleccionados.
+                    </p>
+                    <p class="about-description">
+                        Transformamos botellas de vidrio, metales recuperados, plásticos reciclados y telas reutilizadas 
+                        en joyas elegantes y modernas que cuentan una historia de cuidado por nuestro planeta.
+                    </p>
+                    <div class="values">
+                        <div class="value-item">
+                            <span class="value-icon">🌱</span>
+                            <h4>Sostenibilidad</h4>
+                            <p>100% materiales reciclados</p>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">✨</span>
+                            <h4>Unicidad</h4>
+                            <p>Cada pieza es única</p>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">❤️</span>
+                            <h4>Artesanía</h4>
+                            <p>Hecho a mano con amor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">¿Tienes alguna pregunta o quieres una pieza personalizada?</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@joyeriareciclada.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+34 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>España</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu email" required>
+                    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Joyería Reciclada</h3>
+                    <p>Creando belleza sostenible, una pieza a la vez.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Joyería Reciclada. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cursor Effect -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <!-- Particles Container -->
+    <div id="particles-container"></div>
+    
+    <!-- Product Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="modal-image-placeholder" id="modalImage">💎</div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle" class="modal-title"></h2>
+                    <p id="modalDescription" class="modal-description"></p>
+                    <div class="modal-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Categoría:</span>
+                            <span id="modalCategory" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Material:</span>
+                            <span id="modalMaterial" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Estilo:</span>
+                            <span id="modalStyle" class="detail-value"></span>
+                        </div>
+                    </div>
+                    <div class="modal-features">
+                        <h3>Características</h3>
+                        <ul id="modalFeatures">
+                            <li>Hecho 100% con materiales reciclados</li>
+                            <li>Diseño único y artesanal</li>
+                            <li>Eco-friendly y sostenible</li>
+                            <li>Perfecto para cualquier ocasión</li>
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="modal-button contact-btn">Contactar</button>
+                        <button class="modal-button favorite-btn">❤️ Favorito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
